@@ -1,98 +1,117 @@
-# Interesting events for responsible AI
+<img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" class="logo" width="120"/>
 
-Here is a curated list of major 2025 Europe-based events focused squarely on responsible AI, spanning policy, governance, ethics, fairness and domain-specific applications. Each offers opportunities to showcase your non-profit’s work, network with peers, and help shape best practices and regulation.  
+## Major Conferences in Europe on AI Governance and Responsible AI (2024–2025)
 
-Over the next year there is a rich calendar of Europe-hosted gatherings—from high-level policy forums in Geneva and Paris, to practitioner-oriented summits in London and Dublin, to sector-specific events in Rotterdam and Munich—devoted to the safe, ethical, and trustworthy development of AI. These bring together regulators, industry leaders, academics and civil society to tackle AI governance (IAPP, IRM UK) and ethics (AIES, IASEAI), technical methods for fairness and safety (AI Fairness Cluster, AISoLA), and responsible AI in critical sectors (health care). Whether your non-profit focuses on policy advocacy, technical standards, or public engagement, there’s a forum to align, learn, and contribute.  
+Below is a list of notable conferences in Europe that focus on AI governance, responsible AI, and related ethical, regulatory, and technical aspects:
 
-## 1. IASEAI ’25 – International Association for Safe & Ethical AI  
-**When:** February 6–7, 2025  
-**Where:** OECD La Muette Headquarters and Conference Centre, Paris, France (hybrid)  ([[International Association for Safe & Ethical AI Conference — IASEAI 2025](https://www.iaseai.org/conference)](https://www.iaseai.org/conference))  
-**Focus:** AI safety and ethics across academia, industry, civil society and government; invited keynotes include Yoshua Bengio, Kate Crawford, Geoffrey Hinton, Max Tegmark, Stuart Russell  ([[International Association for Safe & Ethical AI Conference — IASEAI 2025](https://www.iaseai.org/conference)](https://www.iaseai.org/conference))  
-**Why Attend:** Official side-event to the Paris AI Action Summit; free by invitation upon statement-of-interest  ([[International Association for Safe & Ethical AI Conference — IASEAI 2025](https://www.iaseai.org/conference)](https://www.iaseai.org/conference))  
-**Website:** iaseai.org/conference  
+**AI Governance Conference Europe 2025**
 
-## 2. AI Fairness Cluster Conference & AIMMES Workshop 2025  
-**When:** March 20–21, 2025  
-**Where:** Online & Brussels (EU-funded cluster hub)  ([[AI Fairness Cluster Conference & AIMMES Workshop 2025](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com)](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com))  
-**Focus:** Bias detection and mitigation, regulatory implications of the EU AI Act, cross-project collaboration (AEQUITAS, BIAS, FINDHR, MAMMOth)  ([[AI Fairness Cluster Conference & AIMMES Workshop 2025](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com)](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com))  
-**Why Attend:** Free registration; deep-dive into practical fairness tools and policy dialogue with EU project leads  ([[AI Fairness Cluster Conference & AIMMES Workshop 2025](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com)](https://www.ai4europe.eu/news-and-events/events/ai-event/ai-fairness-cluster-conference-aimmes-workshop?utm_source=chatgpt.com))  
-**Website:** ai4europe.eu  
+- **Location:** London, UK
+- **Dates:** 17–20 March 2025
+- **Overview:** This four-day event is dedicated to AI governance, data governance, and master data management. It features five focused tracks, including deep dives into AI ethics, regulatory compliance, and practical governance strategies, with speakers from major organizations such as the Bank of England, Volvo Cars, and the London Stock Exchange Group[^3][^5][^7].
 
-## 3. AI Governance Conference Europe (IRM UK)  
-**When:** March 17–20, 2025  
-**Where:** London, UK  ([[AI Governance Conference Europe 2025 - IRM UK](https://irmuk.co.uk/aig/)](https://irmuk.co.uk/aig/))  
-**Focus:** Four-day immersive on data governance, AI governance, master data management; case studies from Bank of England, Jaguar Land Rover, Schroders  ([[AI Governance Conference Europe 2025 - IRM UK](https://irmuk.co.uk/aig/)](https://irmuk.co.uk/aig/))  
-**Why Attend:** Practical workshops, peer networking, awards for best practice; senior-level audience of 250+ professionals  ([[AI Governance Conference Europe 2025 - IRM UK](https://irmuk.co.uk/aig/)](https://irmuk.co.uk/aig/))  
-**Website:** irmuk.co.uk/aig  
+**Responsible AI Summit (Europe)**
 
-## 4. Global Conference on AI, Security and Ethics 2025 (UNIDIR)  
-**When:** March 27–28, 2025  
-**Where:** Palais des Nations, Geneva, Switzerland (hybrid)  ([[Global Conference on AI, Security and Ethics 2025 → UNIDIR](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/)](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/))  
-**Focus:** AI’s implications for peace, security, defence; UN leaders and diplomats, technical deep-dives on lifecycle management, data governance, human-AI interaction  ([[Global Conference on AI, Security and Ethics 2025 → UNIDIR](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/)](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/))  
-**Why Attend:** Engage with multilateral policy processes (RAISE initiative with Microsoft), submit poster presentations  ([[Global Conference on AI, Security and Ethics 2025 → UNIDIR](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/)](https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/))  
-**Website:** unidir.org/event/global-conference-on-ai-security-and-ethics-2025  
+- **Overview:** Billed as Europe’s first and trusted gathering for enterprise leaders in responsible AI, this summit focuses on actionable insights for AI governance, risk management, and regulatory standards. It brings together industry, academia, and policy leaders to discuss safe, compliant, and ethical AI adoption[^4].
 
-## 5. IAPP AI Governance Global Europe 2025  
-**When:** May 14–15, 2025 (training/workshops May 12–13)  
-**Where:** The Convention Centre, Dublin, Ireland  ([
+**Conference on Responsible AI in Health Care 2025**
 
-		    	    	
-					IAPP AI Governance Global Europe 2025	
-			](https://iapp.org/conference/iapp-ai-governance-global-europe/))  
-**Focus:** EU AI Act implications, governance frameworks, compliance best practices; keynote from EU Commissioner Michael McGrath  ([
+- **Location:** Rotterdam, Netherlands
+- **Dates:** 10–12 September 2025
+- **Overview:** This event addresses the impact of AI in healthcare, focusing on responsible and ethical implementation in high-stakes medical environments. It covers normative questions and practical strategies for shaping responsible AI in healthcare systems[^2].
 
-		    	    	
-					IAPP AI Governance Global Europe 2025	
-			](https://iapp.org/conference/iapp-ai-governance-global-europe/))  
-**Why Attend:** Leadership-level networking, hands-on workshops and “justify your trip” funding support materials  ([
+**3rd International Workshop on Responsible AI Engineering (RAIE 2025)**
 
-		    	    	
-					IAPP AI Governance Global Europe 2025	
-			](https://iapp.org/conference/iapp-ai-governance-global-europe/))  
-**Website:** iapp.org/conference/iapp-ai-governance-global-europe  
+- **Overview:** This workshop brings together researchers and practitioners from software engineering, AI, ethics, and regulatory bodies to tackle the challenges of responsible and safe AI engineering. It emphasizes trustworthy AI systems, diversity, inclusion, and the development of practical tools and frameworks for responsible AI[^6].
 
-## 6. EBEN Annual Conference 2025: AI, Business Ethics & Corporate Responsibility  
-**When:** May 29–31, 2025  
-**Where:** Catholic Academy in Bavaria, Munich, Germany  ([[EBEN European Business Ethics Network Annual Conference 2025](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com)](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com))  
-**Focus:** Intersection of AI deployment, business ethics, corporate responsibility; organized by European Business Ethics Network and TUM IEAI  ([[EBEN European Business Ethics Network Annual Conference 2025](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com)](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com))  
-**Why Attend:** Academic and practitioner panels on normative frameworks, value-sensitive design in industry contexts  ([[EBEN European Business Ethics Network Annual Conference 2025](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com)](https://www.ieai.sot.tum.de/event/eben-2025/?utm_source=chatgpt.com))  
-**Website:** ieai.sot.tum.de/event/eben-2025  
+**Big Data Conference Europe 2025**
 
-## 7. Summer School on AI, Ethics and Human Rights  
-**When:** June 23–27, 2025  
-**Where:** Rome, Italy (hybrid)  ([[Summer School on Artificial Intelligence (AI), Ethics and Human ...](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com)](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com))  
-**Focus:** Intensive courses on AI ethics, human rights impacts, policy instruments; hosted by UNICRI  ([[Summer School on Artificial Intelligence (AI), Ethics and Human ...](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com)](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com))  
-**Why Attend:** Certificate-granting program ideal for non-profit staff to deepen policy and rights-based expertise  ([[Summer School on Artificial Intelligence (AI), Ethics and Human ...](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com)](https://unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025?utm_source=chatgpt.com))  
-**Website:** unicri.org/advanced-education-artificial-intelligence-ai-ethics-human-rights-2025  
+- **Location:** Vilnius, Lithuania (Hybrid)
+- **Dates:** 18–21 November 2025
+- **Overview:** While broader in scope, this conference includes key sessions on AI governance, responsible AI, and related topics such as deep learning and predictive analytics, attracting a diverse audience from across Europe[^1].
 
-## 8. [Responsible AI in Health Care](https://craihc.com/?utm_source=chatgpt.com)  
-**When:** September 11–12, 2025  
-**Where:** Rotterdam, Netherlands  ([Responsible AI in Health Care](https://craihc.com/?utm_source=chatgpt.com))  
-**Focus:** Responsible deployment of AI in medicine—ethics, accountability, governance, patient-doctor relationship impacts; hosted by TU Delft, Erasmus MC  ([[Responsible AI in Health Care](https://craihc.com/?utm_source=chatgpt.com)](https://craihc.com/?utm_source=chatgpt.com))  
-**Why Attend:** Connect with 400–650 international stakeholders across medical, ethical, legal, design domains  ([[Responsible AI in Health Care](https://craihc.com/?utm_source=chatgpt.com)](https://craihc.com/?utm_source=chatgpt.com))  
-**Website:** craihc.com  
+**AISB Convention 2025**
 
-## 9. Responsible AI Summit 2025 (IQPC)  
-**When:** September 23–24, 2025  
-**Where:** London, United Kingdom  ([[Responsible AI Summit - Standard Content](https://www.aidataanalytics.network/events-responsible-ai-summit/downloads/standard-content-mt?utm_source=chatgpt.com)](https://www.aidataanalytics.network/events-responsible-ai-summit/downloads/standard-content-mt?utm_source=chatgpt.com), [[Responsible AI Summit 2025 | Events - Quirk's](https://www.quirks.com/events/responsible-ai-summit-2025?utm_source=chatgpt.com)](https://www.quirks.com/events/responsible-ai-summit-2025?utm_source=chatgpt.com))  
-**Focus:** Enterprise-scale AI trustworthiness, governance, compliance, sustainability and risk; senior industry, academic and regulator lineup  ([[Responsible AI Summit - Standard Content](https://www.aidataanalytics.network/events-responsible-ai-summit/downloads/standard-content-mt?utm_source=chatgpt.com)](https://www.aidataanalytics.network/events-responsible-ai-summit/downloads/standard-content-mt?utm_source=chatgpt.com))  
-**Why Attend:** Only Europe-dedicated forum uniting leaders to operationalize responsible AI under the EU AI Act  ([[Responsible AI Summit 2025 | Events - Quirk's](https://www.quirks.com/events/responsible-ai-summit-2025?utm_source=chatgpt.com)](https://www.quirks.com/events/responsible-ai-summit-2025?utm_source=chatgpt.com))  
-**Website:** aidataanalytics.network/events-responsible-ai-summit  
-
-## 10. AIES 2025 – AAAI/ACM Conference on AI, Ethics, and Society  
-**When:** October 20–22, 2025  
-**Where:** IE University Tower, Madrid, Spain  ([[Aies Conference – Conference on Artificial Intelligence, Ethics and ...](https://www.aies-conference.com/?utm_source=chatgpt.com)](https://www.aies-conference.com/?utm_source=chatgpt.com))  
-**Focus:** Interdisciplinary research on morality, governance, transparency, fairness, environmental impacts of AI; call for papers open until May 14, 2025  ([[Aies Conference – Conference on Artificial Intelligence, Ethics and ...](https://www.aies-conference.com/?utm_source=chatgpt.com)](https://www.aies-conference.com/?utm_source=chatgpt.com))  
-**Why Attend:** Publish and present peer-reviewed work to a multi-disciplinary audience of ethicists, computer scientists, policy experts  ([[Aies Conference – Conference on Artificial Intelligence, Ethics and ...](https://www.aies-conference.com/?utm_source=chatgpt.com)](https://www.aies-conference.com/?utm_source=chatgpt.com))  
-**Website:** aies-conference.com/2025  
-
-## 11. AISoLA 2025 Track: Responsible & Trusted AI  
-**When:** November 1–5, 2025  
-**Where:** Faliraki, Rhodes, Greece  ([[AISoLA 2025 Conference Track: Responsible and Trusted AI](https://philevents.org/event/show/134398?utm_source=chatgpt.com)](https://philevents.org/event/show/134398?utm_source=chatgpt.com))  
-**Focus:** Interdisciplinary perspectives on trustworthy AI—philosophy, normative ethics, socio-technical systems; hosted by CERTAIN and Lamarr Institute  ([[AISoLA 2025 Conference Track: Responsible and Trusted AI](https://philevents.org/event/show/134398?utm_source=chatgpt.com)](https://philevents.org/event/show/134398?utm_source=chatgpt.com))  
-**Why Attend:** Blend of academic philosophy and AI safety engineering suited for non-profits bridging ethics and tech  ([[AISoLA 2025 Conference Track: Responsible and Trusted AI](https://philevents.org/event/show/134398?utm_source=chatgpt.com)](https://philevents.org/event/show/134398?utm_source=chatgpt.com))  
-**Website:** philevents.org/event/show/134398  
+- **Organizer:** The Society for the Study of Artificial Intelligence and Simulation of Behaviour
+- **Overview:** While not exclusively focused on governance, this convention is a major European event for AI researchers, often featuring tracks and workshops on ethical and responsible AI[^8].
 
 ---
 
-By selecting the events above that best match your non-profit’s focus—be it policy advocacy, technical governance, sectoral ethics, or public engagement—you can maximize your impact and visibility in Europe’s responsible AI ecosystem.
+### Summary Table
+
+| Conference Name | Location | Dates | Focus Areas |
+| :-- | :-- | :-- | :-- |
+| AI Governance Conference Europe 2025 | London, UK | 17–20 March 2025 | AI governance, ethics, regulation, MDM |
+| Responsible AI Summit (Europe) | Varies | 2024/2025 | Responsible AI, governance, risk, compliance |
+| Responsible AI in Health Care 2025 | Rotterdam, NL | 10–12 September 2025 | Responsible AI in healthcare |
+| RAIE 2025 (Responsible AI Engineering Workshop) | Varies (Europe) | 2025 | Responsible AI engineering, safety, ethics |
+| Big Data Conference Europe 2025 | Vilnius, Lithuania | 18–21 November 2025 | AI, governance, analytics, responsible AI |
+| AISB Convention 2025 | UK | 2025 | AI research, ethics, responsible AI |
+
+
+---
+
+These conferences provide extensive opportunities for networking, knowledge sharing, and staying updated on the latest developments in AI governance and responsible AI across Europe. For the most current details, always check the official conference websites, as dates and locations may change.
+
+<div style="text-align: center">⁂</div>
+
+[^1]: https://www.datacamp.com/blog/top-ai-conferences
+
+[^2]: https://www.tudelft.nl/evenementen/2025/tbm/conference-2025-responsible-ai-in-health-care
+
+[^3]: https://irmuk.co.uk/aig/
+
+[^4]: https://www.aidataanalytics.network/events-responsible-ai-summit
+
+[^5]: https://irmuk.co.uk/dgmdm/
+
+[^6]: https://conf.researchr.org/home/icse-2025/raie-2025
+
+[^7]: https://www.businessbullet.co.uk/2025-data-governance-ai-governance-master-data-management-conference-europe/
+
+[^8]: https://websets.exa.ai/events-important-ai-conferences-europe-2025-cm6zb259u008mfckjcsfpw6j5
+
+[^9]: https://www.semanticscholar.org/paper/4847bed2cd59740ba5427fdc4b024f00288ff0a1
+
+[^10]: https://www.semanticscholar.org/paper/84189729a13049d608c101869043101d20690763
+
+[^11]: https://iapp.org/conference/iapp-ai-governance-global-europe/
+
+[^12]: https://iapp.org/conferences/
+
+[^13]: https://www.ecai2024.eu
+
+[^14]: https://na.eventscloud.com/ereg/newreg.php?eventid=826300
+
+[^15]: https://aiconferences.ai
+
+[^16]: https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/
+
+[^17]: https://academicintegrity.eu/conference/
+
+[^18]: https://www.coe.int/en/web/artificial-intelligence/work-in-progress
+
+[^19]: https://www.wilmerhale.com/en/insights/events/20250521-ai-governance-conference-for-europe---navigating-compliance-strategy
+
+[^20]: https://london.theaisummit.com
+
+[^21]: https://www.aies-conference.com
+
+[^22]: https://worldsummit.ai
+
+[^23]: https://pubmed.ncbi.nlm.nih.gov/40266896/
+
+[^24]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12017475/
+
+[^25]: https://www.semanticscholar.org/paper/444156420dca066d2599c7914bed55de3a71f629
+
+[^26]: https://www.semanticscholar.org/paper/5dfd6aa93ea847932f75d03b0d031dba11cf748f
+
+[^27]: https://arxiv.org/abs/2408.06847
+
+[^28]: https://www.semanticscholar.org/paper/9caa10fad995ed9a5b4ab5da628a65ce4d93a2cc
+
+[^29]: https://www.semanticscholar.org/paper/b24b06069392197c5835983f4aba41853fbc1b62
+
+[^30]: https://www.semanticscholar.org/paper/c602654d5fce3c4e4693831dc2e6547548596952
+
