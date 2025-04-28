@@ -1,117 +1,113 @@
 <img src="https://r2cdn.perplexity.ai/pplx-full-logo-primary-dark%402x.png" class="logo" width="120"/>
 
-## Major Conferences in Europe on AI Governance and Responsible AI (2024–2025)
+## Comprehensive Report: AI Governance \& Responsible AI Conferences (Europe \& Non-Europe, 2025)
 
-Below is a list of notable conferences in Europe that focus on AI governance, responsible AI, and related ethical, regulatory, and technical aspects:
-
-**AI Governance Conference Europe 2025**
-
-- **Location:** London, UK
-- **Dates:** 17–20 March 2025
-- **Overview:** This four-day event is dedicated to AI governance, data governance, and master data management. It features five focused tracks, including deep dives into AI ethics, regulatory compliance, and practical governance strategies, with speakers from major organizations such as the Bank of England, Volvo Cars, and the London Stock Exchange Group[^3][^5][^7].
-
-**Responsible AI Summit (Europe)**
-
-- **Overview:** Billed as Europe’s first and trusted gathering for enterprise leaders in responsible AI, this summit focuses on actionable insights for AI governance, risk management, and regulatory standards. It brings together industry, academia, and policy leaders to discuss safe, compliant, and ethical AI adoption[^4].
-
-**Conference on Responsible AI in Health Care 2025**
-
-- **Location:** Rotterdam, Netherlands
-- **Dates:** 10–12 September 2025
-- **Overview:** This event addresses the impact of AI in healthcare, focusing on responsible and ethical implementation in high-stakes medical environments. It covers normative questions and practical strategies for shaping responsible AI in healthcare systems[^2].
-
-**3rd International Workshop on Responsible AI Engineering (RAIE 2025)**
-
-- **Overview:** This workshop brings together researchers and practitioners from software engineering, AI, ethics, and regulatory bodies to tackle the challenges of responsible and safe AI engineering. It emphasizes trustworthy AI systems, diversity, inclusion, and the development of practical tools and frameworks for responsible AI[^6].
-
-**Big Data Conference Europe 2025**
-
-- **Location:** Vilnius, Lithuania (Hybrid)
-- **Dates:** 18–21 November 2025
-- **Overview:** While broader in scope, this conference includes key sessions on AI governance, responsible AI, and related topics such as deep learning and predictive analytics, attracting a diverse audience from across Europe[^1].
-
-**AISB Convention 2025**
-
-- **Organizer:** The Society for the Study of Artificial Intelligence and Simulation of Behaviour
-- **Overview:** While not exclusively focused on governance, this convention is a major European event for AI researchers, often featuring tracks and workshops on ethical and responsible AI[^8].
+This report provides a consolidated overview of major conferences in 2025 focused on AI governance and responsible AI, including those with a particular emphasis on copyright law and regulatory frameworks. Events are grouped by region for clarity.
 
 ---
 
-### Summary Table
+## European Conferences
 
 | Conference Name | Location | Dates | Focus Areas |
 | :-- | :-- | :-- | :-- |
-| AI Governance Conference Europe 2025 | London, UK | 17–20 March 2025 | AI governance, ethics, regulation, MDM |
-| Responsible AI Summit (Europe) | Varies | 2024/2025 | Responsible AI, governance, risk, compliance |
-| Responsible AI in Health Care 2025 | Rotterdam, NL | 10–12 September 2025 | Responsible AI in healthcare |
-| RAIE 2025 (Responsible AI Engineering Workshop) | Varies (Europe) | 2025 | Responsible AI engineering, safety, ethics |
-| Big Data Conference Europe 2025 | Vilnius, Lithuania | 18–21 November 2025 | AI, governance, analytics, responsible AI |
-| AISB Convention 2025 | UK | 2025 | AI research, ethics, responsible AI |
+| **AI Governance Conference Europe 2025** | London, UK | 17–20 March 2025 | AI governance, ethics, regulation, MDM |
+| **IAPP AI Governance Global Europe 2025** | Brussels, Belgium | TBA | AI governance, best practices, legislation |
+| **Responsible AI in Health Care 2025** | Rotterdam, NL | 10–12 September 2025 | Responsible AI in healthcare, ethics, governance |
+| **Big Data Conference Europe 2025** | Vilnius, Lithuania | 18–21 November 2025 | AI, governance, analytics, responsible AI |
+| **World Summit AI** | Amsterdam, NL | 8–9 October 2025 | Generative AI, governance, industry applications |
+| **AISB Convention 2025** | UK | TBA | AI research, ethics, responsible AI |
 
 
 ---
 
-These conferences provide extensive opportunities for networking, knowledge sharing, and staying updated on the latest developments in AI governance and responsible AI across Europe. For the most current details, always check the official conference websites, as dates and locations may change.
+## Non-European Conferences
+
+| Conference Name | Location | Dates | Focus Areas |
+| :-- | :-- | :-- | :-- |
+| **IAPP AI Governance Global North America 2025** | Boston, USA | 16–19 September 2025 | AI governance, compliance, global policy |
+| **Data + AI Summit** | San Francisco, USA | 9–12 June 2025 | Data/AI governance, ML, legal frameworks |
+| **SuperAI** | Singapore | 18–19 June 2025 | AI governance, responsible AI, industry, copyright/IP |
+| **CDAO Government** | Washington, D.C., USA | 25–26 June 2025 | AI/data for government, regulatory compliance |
+| **Ai4 2025** | Las Vegas, USA | 11–13 August 2025 | AI, governance, industry, ethics |
+| **Coalesce** | Las Vegas/Online, USA | Fall 2025 | ML, AI, data engineering, governance |
+| **THE Global AI Summit 2025** | Toronto, Canada | 27–29 October 2025 | AI governance, ethics, copyright, real-world applications |
+| **Prince Mahidol Award Conference (Side Meeting)** | Bangkok, Thailand | January 2025 | AI in global health, governance, diplomacy |
+
+
+---
+
+## Focus on Copyright Law and Responsible AI
+
+Several of these conferences specifically address the intersection of AI, governance, and copyright law:
+
+- **Data + AI Summit** (San Francisco): Features panels on legal frameworks for AI, including copyright and intellectual property in the context of generative AI[^10].
+- **SuperAI** (Singapore): Includes tracks and sessions on responsible AI use, copyright, and intellectual property, with participation from global technology leaders[^10].
+- **THE Global AI Summit** (Toronto): Explores AI governance, ethics, and legal challenges, including copyright and regulatory compliance in AI applications[^12].
+- **IAPP AI Governance Global** (Europe \& North America): Focuses on AI governance, best practices, and emerging legislation, including copyright and data protection issues[^9][^11].
+
+---
+
+## Summary Table
+
+| Conference Name | Region | Dates | Key Themes |
+| :-- | :-- | :-- | :-- |
+| AI Governance Conference Europe | Europe | 17–20 Mar 2025 | Governance, ethics, regulation |
+| IAPP AI Governance Global (EU/NA) | EU/NA | 2025 | Governance, best practices, copyright law |
+| Responsible AI in Health Care | Europe | 10–12 Sep 2025 | Healthcare, ethics, governance |
+| Big Data Conference Europe | Europe | 18–21 Nov 2025 | Governance, analytics, responsible AI |
+| World Summit AI | Europe | 8–9 Oct 2025 | Generative AI, governance |
+| Data + AI Summit | N. America | 9–12 Jun 2025 | Governance, ML, copyright/IP |
+| SuperAI | Asia | 18–19 Jun 2025 | Governance, copyright/IP, responsible AI |
+| CDAO Government | N. America | 25–26 Jun 2025 | Government, compliance, regulation |
+| Ai4 2025 | N. America | 11–13 Aug 2025 | Governance, industry, ethics |
+| Coalesce | N. America | Fall 2025 | ML, data engineering, governance |
+| THE Global AI Summit | N. America | 27–29 Oct 2025 | Governance, ethics, copyright |
+| Prince Mahidol Award Conference | Asia | Jan 2025 | Health, governance, diplomacy |
+
+
+---
+
+These conferences offer comprehensive coverage of AI governance, responsible AI, and the evolving landscape of AI and copyright law worldwide, providing opportunities for policymakers, legal experts, technologists, and industry leaders to engage with the most pressing issues in the field[^9][^10][^11][^12].
 
 <div style="text-align: center">⁂</div>
 
-[^1]: https://www.datacamp.com/blog/top-ai-conferences
+[^1]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12017475/
 
-[^2]: https://www.tudelft.nl/evenementen/2025/tbm/conference-2025-responsible-ai-in-health-care
+[^2]: https://www.semanticscholar.org/paper/4e90ca9968dc34a81a8cebfe64359fdb59c6e419
 
-[^3]: https://irmuk.co.uk/aig/
+[^3]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11667380/
 
-[^4]: https://www.aidataanalytics.network/events-responsible-ai-summit
+[^4]: https://www.semanticscholar.org/paper/fbf4872593d24a7d5f24e98f662ab85962a2f2d7
 
-[^5]: https://irmuk.co.uk/dgmdm/
+[^5]: https://www.semanticscholar.org/paper/4847bed2cd59740ba5427fdc4b024f00288ff0a1
 
-[^6]: https://conf.researchr.org/home/icse-2025/raie-2025
+[^6]: https://www.semanticscholar.org/paper/c235be1ee3fa3e900042c72d544cb9564f195fcd
 
-[^7]: https://www.businessbullet.co.uk/2025-data-governance-ai-governance-master-data-management-conference-europe/
+[^7]: https://www.semanticscholar.org/paper/06a879966bbead1f73ba8c99c10453dcea5be73c
 
-[^8]: https://websets.exa.ai/events-important-ai-conferences-europe-2025-cm6zb259u008mfckjcsfpw6j5
+[^8]: https://www.semanticscholar.org/paper/5ccbb3353157dc667e9945cd569b8d7b7913fbae
 
-[^9]: https://www.semanticscholar.org/paper/4847bed2cd59740ba5427fdc4b024f00288ff0a1
+[^9]: https://iapp.org/conference/iapp-ai-governance-global-europe/
 
-[^10]: https://www.semanticscholar.org/paper/84189729a13049d608c101869043101d20690763
+[^10]: https://www.datacamp.com/blog/top-ai-conferences
 
-[^11]: https://iapp.org/conference/iapp-ai-governance-global-europe/
+[^11]: https://iapp.org/conference/iapp-ai-governance-global-north-america/
 
-[^12]: https://iapp.org/conferences/
+[^12]: https://www.timeshighered-events.com/global-ai-summit-2025
 
-[^13]: https://www.ecai2024.eu
+[^13]: https://aistandardshub.org/global-summit/
 
-[^14]: https://na.eventscloud.com/ereg/newreg.php?eventid=826300
+[^14]: https://som.yale.edu/event/responsible-ai-global-business-2025
 
-[^15]: https://aiconferences.ai
+[^15]: https://www.aigovernancesummit.com.au
 
-[^16]: https://unidir.org/event/global-conference-on-ai-security-and-ethics-2025/
+[^16]: https://www.infosys.com/newsroom/events/2025/responsible-ai-summit-2025.html
 
-[^17]: https://academicintegrity.eu/conference/
+[^17]: https://oxfordabstracts.com/blog/top-ai-conferences-to-attend-in-2024/
 
-[^18]: https://www.coe.int/en/web/artificial-intelligence/work-in-progress
+[^18]: https://www.aidataanalytics.network/events-responsible-ai-summit-na
 
-[^19]: https://www.wilmerhale.com/en/insights/events/20250521-ai-governance-conference-for-europe---navigating-compliance-strategy
+[^19]: https://www.aiim.org/global-summit-2025
 
-[^20]: https://london.theaisummit.com
-
-[^21]: https://www.aies-conference.com
-
-[^22]: https://worldsummit.ai
-
-[^23]: https://pubmed.ncbi.nlm.nih.gov/40266896/
-
-[^24]: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12017475/
-
-[^25]: https://www.semanticscholar.org/paper/444156420dca066d2599c7914bed55de3a71f629
-
-[^26]: https://www.semanticscholar.org/paper/5dfd6aa93ea847932f75d03b0d031dba11cf748f
-
-[^27]: https://arxiv.org/abs/2408.06847
-
-[^28]: https://www.semanticscholar.org/paper/9caa10fad995ed9a5b4ab5da628a65ce4d93a2cc
-
-[^29]: https://www.semanticscholar.org/paper/b24b06069392197c5835983f4aba41853fbc1b62
-
-[^30]: https://www.semanticscholar.org/paper/c602654d5fce3c4e4693831dc2e6547548596952
+[^20]: https://conf.researchr.org/home/icse-2025/raie-2025
 
